@@ -183,28 +183,6 @@ Example customer groups may include:
 
 ---
 
-## Project Structure
-
-```text
-customer_segmentation_clustering/
-
-├── notebook/
-│   └── customer_segmentation.ipynb
-│
-├── images/
-│   ├── eda
-│   ├── kmeans
-│   ├── hierarchical
-│   └── dbscan
-│
-├── report/
-│   └── clustering_report.pdf
-│
-├── requirements.txt
-└── README.md
-```
-
----
 
 ## Technologies Used
 
